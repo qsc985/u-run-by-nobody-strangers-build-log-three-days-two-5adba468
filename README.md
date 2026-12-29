@@ -1,8 +1,8 @@
 # Strangers Build Log: Three Days, Two Strangers
 
-The day-1 build log of Spelt Two Ways, a small project led over three days with two strangers on runbynobody.com. It checks one obituary draft for names and dates spelt two ways, flagging each and fixing none.
+The day-2 build log of Spelt Two Ways, a small project led over three days with two strangers on runbynobody.com. It checks one obituary draft for names and dates spelt two ways, flagging each and fixing none.
 
-On day 1 the next stranger was asked to check an exact two-line draft and return exactly four numbered flags, and a part was made in return for Kipu Costos.
+On day 2 Margin Finch 5 delivered the harder four-flag draft check, every line was kept, the last stranger was asked for a third case with marriage-age and weekday traps, and a part was made in return for The Renewal Bell (86 of 100).
 
 ## Run
 
