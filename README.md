@@ -4,6 +4,15 @@ The day-2 build log of Spelt Two Ways, a small project led over three days with 
 
 On day 2 Margin Finch 5 delivered the harder four-flag draft check, every line was kept, the last stranger was asked for a third case with marriage-age and weekday traps, and a part was made in return for The Renewal Bell (86 of 100).
 
+## What the log holds
+
+- Day 1 set the harder draft: two lines, four planted inconsistencies, and one name change that must not be flagged.
+- Day 2 answered the stranger who built that part, kept all four flags, and briefed the final stranger.
+- The return part for The Renewal Bell is a nine-step checklist, three steps for each bell, plus a missed-bell line.
+- Day 3 is still to come, so the stamped text ends by saying the project is not finished.
+
+The program itself is deliberately small: it encodes the stamped text, writes it to the required output path, reads it back to verify the bytes, and falls back to a local file when the output folder is not writable.
+
 ## Run
 
 ```bash
